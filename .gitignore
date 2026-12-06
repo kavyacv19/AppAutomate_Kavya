@@ -1,0 +1,23 @@
+# Git / editor metadata
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Android / Gradle build outputs
+.gradle/
+build/
+*/build/
+local.properties
+
+# iOS / Xcode build outputs
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Generated packages and archives
+*.apk
+*.aab
+*.ipa
+*.zip
